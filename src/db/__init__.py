@@ -1,0 +1,1 @@
+"""Claims database (Phase 2).  Logins and the audit log are NOT here: they live in src/services/store.py."""

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="44" viewBox="0 0 196 44">
+  <rect x="0" y="0" width="196" height="44" rx="8" fill="#111822"/>
+  <path d="M22 7 L34 11.6 V21 C34 28 28.7 32.9 22 35.4 C15.3 32.9 10 28 10 21 V11.6 Z" fill="#C9A227"/>
+  <path d="M14.4 21.6 H18.8 L21.2 15.4 L24.7 27 L27.1 21.6 H30.4" fill="none" stroke="#111822" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="43" y="29" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#EFEADF" letter-spacing="-0.2">Fraud<tspan fill="#C9A227">Dex</tspan></text>
+</svg>

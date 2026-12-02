@@ -1,0 +1,118 @@
+# FraudDex visual theme. Light and dark are both defined; users switch in the app menu (top right, three dots, Settings).
+# To restyle the whole app, change the colours below and save: the page reloads by itself.
+
+[client]
+toolbarMode = "viewer"            # hides Deploy and developer options, keeps the theme switch
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 50
+
+# ---------------------------------------------------------------- shared by both modes
+[theme]
+baseFontSize = 16
+metricValueFontSize = "2.1rem"
+metricValueFontWeight = 600
+showSidebarBorder = false
+font = "sans-serif"
+headingFont = "sans-serif"
+headingFontSizes = ["2.3rem", "1.65rem", "1.3rem"]
+headingFontWeights = [700, 600, 600]
+codeFont = "monospace"
+baseRadius = "0.7rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+paddingTop = "2.5rem"
+chartDivergingColors = ["#7F1D1D", "#9F2D2D", "#C0504D", "#D98C85", "#EBC3BD", "#C9DCCB", "#8FB79C", "#4F8F6D", "#2F6B4F", "#1F4D38"]
+
+# ---------------------------------------------------------------- LIGHT  (ivory paper, navy ink, antique gold)
+[theme.light]
+primaryColor = "#1E3A5F"
+backgroundColor = "#F8F5EE"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C2333"
+linkColor = "#1E4F8F"
+borderColor = "#E6DFD0"
+dataframeBorderColor = "#E6DFD0"
+dataframeHeaderBackgroundColor = "#F1ECDF"
+dataframeHeaderTextColor = "#5B5445"
+codeBackgroundColor = "#F1ECDF"
+codeTextColor = "#1C2333"
+redColor = "#9F2D2D"
+redBackgroundColor = "#FBEFED"
+redTextColor = "#7A1F1F"
+orangeColor = "#B45F1B"
+orangeBackgroundColor = "#FBF1E6"
+orangeTextColor = "#7C410F"
+yellowColor = "#A67C1A"
+yellowBackgroundColor = "#FBF5E0"
+yellowTextColor = "#6B4F0A"
+greenColor = "#2F6B4F"
+greenBackgroundColor = "#EBF5EE"
+greenTextColor = "#1E4D37"
+blueColor = "#1E4F8F"
+blueBackgroundColor = "#EAF0F8"
+blueTextColor = "#173B6B"
+violetColor = "#6B3F7E"
+violetBackgroundColor = "#F3ECF6"
+violetTextColor = "#4D2A5C"
+grayColor = "#6B6558"
+grayBackgroundColor = "#F1ECDF"
+grayTextColor = "#3E3A30"
+chartCategoricalColors = ["#1E3A5F", "#B8872F", "#2F6B4F", "#9F2D2D", "#4F7CAC", "#6B3F7E", "#8A9A5B"]
+chartSequentialColors = ["#F3EEE0", "#E4DBC2", "#D3C39A", "#C0A870", "#A98A4B", "#8C6F3A", "#6F5830", "#554325", "#3F321C", "#2B2213"]
+
+[theme.light.sidebar]
+primaryColor = "#D6AE60"
+backgroundColor = "#14213D"
+secondaryBackgroundColor = "#1F2F52"
+textColor = "#EDE8DA"
+linkColor = "#E3C27E"
+borderColor = "#2C3E66"
+
+# ---------------------------------------------------------------- DARK  (midnight navy, warm ivory text, gold)
+[theme.dark]
+primaryColor = "#D6AE60"
+backgroundColor = "#0D1220"
+secondaryBackgroundColor = "#151B2D"
+textColor = "#ECE7DA"
+linkColor = "#E3C27E"
+borderColor = "#2A3350"
+dataframeBorderColor = "#2A3350"
+dataframeHeaderBackgroundColor = "#1B2339"
+dataframeHeaderTextColor = "#B5AE9C"
+codeBackgroundColor = "#1B2339"
+codeTextColor = "#ECE7DA"
+redColor = "#E07B74"
+redBackgroundColor = "#2B1517"
+redTextColor = "#F0A9A3"
+orangeColor = "#E39A55"
+orangeBackgroundColor = "#2B1D10"
+orangeTextColor = "#F0BC8A"
+yellowColor = "#E3C27E"
+yellowBackgroundColor = "#262010"
+yellowTextColor = "#EFD9A0"
+greenColor = "#6FBF98"
+greenBackgroundColor = "#0F2419"
+greenTextColor = "#A2DBBF"
+blueColor = "#7FA8DA"
+blueBackgroundColor = "#101D33"
+blueTextColor = "#AFC9EA"
+violetColor = "#B592C6"
+violetBackgroundColor = "#1D1528"
+violetTextColor = "#D2BADE"
+grayColor = "#A39D8E"
+grayBackgroundColor = "#1B2339"
+grayTextColor = "#D3CDBE"
+chartCategoricalColors = ["#D6AE60", "#7FA8DA", "#6FBF98", "#E07B74", "#B592C6", "#8FD0D6", "#C8B98A"]
+chartSequentialColors = ["#161C2E", "#2A2A2C", "#3F392B", "#574A2D", "#715F30", "#8D7634", "#A98F40", "#C2A64E", "#D6BE74", "#EAD9A6"]
+
+[theme.dark.sidebar]
+primaryColor = "#D6AE60"
+backgroundColor = "#080C16"
+secondaryBackgroundColor = "#121A2C"
+textColor = "#ECE7DA"
+linkColor = "#E3C27E"
+borderColor = "#1D2740"
