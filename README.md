@@ -18,11 +18,11 @@ Team: Ankur Sai Teja, Rajashekar Jadi, S Aditya, Veeraj Thota. Guide: V Lakshmi.
 
 ### System architecture
 
-![FraudDex system architecture](docs/frauddex_architecture.png)
+![FraudDex system architecture](docs/FraudDex_System_Architecture.png)
 
 ### Process flow of one claim
 
-![FraudDex process flow of one claim](docs/frauddex_flow.png)
+![FraudDex process flow of one claim](docs/_FraudDex_Process_Logic.png)
 
 *These diagrams show the full target design. Document reading, scanned files, the AI image check and RAG explanations are Phase 3 and 4 and are not built yet (see Status above).*
 
