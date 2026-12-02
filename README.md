@@ -133,22 +133,23 @@ The datasets are not in this repository. Download them yourself and follow their
 ## Project layout
 
 ```
-app.py       web app entry point
-run.py       the one command you use
-config/      settings and editable rules (history rules included)
-data/        your training files (not in Git)
-src/
-  features/  turn claims and provider files into model inputs
-  rules/     the rule engine and the default rules
-  modeling/  model contest, blending, scoring
-  training/  training on the files in data/
-  reporting/ terminal demo, charts, HTML reports
-  db/        SQLite tables
-  services/  everything the web app calls: sign-in, records, history, reports, rule editing
-ui/          web app pages, menu and styling
-models/      trained models (the files are not in Git; reports and charts are)
-test/        database, analyst uploads, outputs (the database is not in Git)
-scripts/     environment check, self-tests, demo data
+frauddex-main/
+├── app.py            web app entry point
+├── run.py            the one command you use
+├── config/           settings and editable rules (history rules included)
+├── data/             your training files (not in Git)
+├── src/
+│   ├── features/     turn claims and provider files into model inputs
+│   ├── rules/        the rule engine and the default rules
+│   ├── modeling/     model contest, blending, scoring
+│   ├── training/     training on the files in data/
+│   ├── reporting/    terminal demo, charts, HTML reports
+│   ├── db/           SQLite tables
+│   └── services/     sign-in, records, history, reports, rule editing
+├── ui/               web app pages, menu and styling
+├── models/           trained models (files not in Git; reports and charts are)
+├── test/             database, analyst uploads, outputs (database not in Git)
+└── scripts/          environment check, self-tests, demo data
 ```
 
 ## Licence
