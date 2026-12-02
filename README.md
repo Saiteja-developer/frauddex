@@ -15,9 +15,9 @@ Major project, GRIET (Gokaraju Rangaraju Institute of Engineering and Technology
 
 ## How it works
 
-![Architecture](docs/frauddex_architecture_updated.png)
+![Architecture](docs/FraudDex_System_Architecture.png)
 
-![Flow](docs/frauddex_flow_updated.png)
+![Flow](docs/_FraudDex_Process_Logic.png)
 
 1. Fraud patterns are written as plain rules (for example `amt_sum > p95`), 57 so far, editable without touching code.
 2. Fourteen machine-learning models from the surveyed papers, plus four anomaly detectors, are compared on cases they never saw. The best are blended into a champion.
