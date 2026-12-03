@@ -2,9 +2,6 @@
 
 FraudDex is a hybrid fraud detection system for health insurance claims. It combines a library of editable rules with a blend of machine-learning models, explains every result in plain language, and provides a web application in which analysts score claims, maintain patient records and record decisions.
 
-**Institution:** Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad. Major project, Batch A9 (Group GR22).
-**Team:** Ankur Sai Teja, Rajashekar Jadi, S Aditya, Veeraj Thota.
-**Guide:** V Lakshmi.
 
 ## Project status
 
